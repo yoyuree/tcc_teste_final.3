@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conte à Marcenaria MRT sobre seu projeto de marcenaria sob medida e solicite uma conversa sobre seu ambiente.">
+    <meta name="theme-color" content="#0a111b">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Orçamento e contato |  MRT Designs e Ambientais">
+    <meta property="og:description" content="Compartilhe sua ideia de móveis sob medida com a Marcenaria MRT.">
+    <meta property="og:url" content="https://yoyuree.github.io/tcc-teste-semifinal/contato.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+    <meta property="og:image:alt" content="Sala contemporânea com mobiliário de madeira">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://yoyuree.github.io/tcc-teste-semifinal/contato.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="practice.png">
+    <script src="index.js" defer></script>
+    <title>Orçamento e contato |  MRT Designs e Ambientais — Marcenaria sob medida</title>
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+    <details class="acessibilidade">
+        <summary>Acessibilidade</summary>
+        <div class="acessibilidade-painel">
+            <p>Personalize a visualização</p>
+            <button type="button" data-acessibilidade="texto-menor">A− Diminuir texto</button>
+            <button type="button" data-acessibilidade="texto-maior">A+ Aumentar texto</button>
+            <button type="button" data-acessibilidade="contraste" aria-pressed="false">Ativar alto contraste</button>
+            <button type="button" data-acessibilidade="restaurar">Restaurar visual</button>
+            <span class="sr-only" data-acessibilidade-status role="status" aria-live="polite"></span>
+        </div>
+    </details>
+    <header class="cabecalho">
+        <a class="logo" href="index.html#inicio" aria-label="MRT Designs e Ambientais — início">MRT<span>Designs e Ambientais</span><small>MARCENARIA SOB MEDIDA</small></a>
+        <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+            <a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a class="botao botao-menu" href="#formulario" aria-current="page">Vamos conversar <span>↗</span></a>
+        </nav>
+    </header>
+    <main id="conteudo">
+        <section class="pagina-hero">
+            <div class="reveal"><p class="etiqueta">VAMOS CONVERSAR?</p><h1>Conte sua ideia<br>pra gente.</h1></div>
+            <p class="reveal">Compartilhe um pouco sobre o ambiente e o que você gostaria de criar. Cada projeto começa entendendo suas necessidades.</p>
+        </section>
+        <section class="contato secao contato-pagina">
+            <div class="contato-texto reveal">
+                <p class="etiqueta">FALE SOBRE SEU PROJETO</p>
+                <h2>O próximo passo<br>começa aqui.</h2>
+                <p>Preencha o formulário com as informações que já tem. Se ainda estiver explorando possibilidades, conte apenas sua ideia inicial.</p>
+                <div class="contato-detalhe"><span class="contato-detalhe-icone" aria-hidden="true">↗</span><span>Uma conversa para entender o espaço e suas possibilidades.</span></div>
+            </div>
+            <form class="formulario reveal" id="formulario" action="mailto:" method="post" enctype="text/plain">
+                <div class="form-grid">
+                    <div class="campo"><label for="nome">Seu nome <span aria-hidden="true">*</span></label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" aria-describedby="nome-erro" required><small class="erro-campo" id="nome-erro" aria-live="polite"></small></div>
+                    <div class="campo"><label for="email">Seu e-mail <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" aria-describedby="email-erro" required><small class="erro-campo" id="email-erro" aria-live="polite"></small></div>
+                    <div class="campo"><label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000"></div>
+                    <div class="campo"><label for="ambiente">Tipo de ambiente</label><select id="ambiente" name="ambiente"><option value="">Selecione uma opção</option><option>Cozinha</option><option>Quarto ou closet</option><option>Sala</option><option>Escritório</option><option>Ambiente completo</option><option>Outro projeto</option></select></div>
+                    <div class="campo campo-largo"><label for="mensagem">O que você tem em mente? <span aria-hidden="true">*</span></label><textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre seu projeto..." aria-describedby="mensagem-erro" required></textarea><small class="erro-campo" id="mensagem-erro" aria-live="polite"></small></div>
+                    <div class="campo campo-largo"><label for="adicionais">Mais alguma informação?</label><textarea id="adicionais" name="adicionais" rows="2" placeholder="Medidas, referências ou detalhes que queira compartilhar (opcional)"></textarea></div>
+                </div>
+                <button class="botao" type="submit">Preparar mensagem no WhatsApp <span>↗</span></button>
+                <p class="form-aviso">O WhatsApp será aberto com uma mensagem pronta com os dados do formulário. Confira o texto e toque em Enviar.</p>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+        <section class="pagina-hero">
+            <div><p class="etiqueta">AINDA ESTÁ SÓ IMAGINANDO?</p><h2>Está tudo bem<br>começar por uma ideia.</h2></div>
+            <div><p>Referências, medidas aproximadas ou uma necessidade específica já ajudam a dar início à conversa.</p><a class="link-seta" href="projetos.html">Explore imagens de referência <span>↗</span></a></div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <div class="rodape-principal">
+            <div class="rodape-marca"><a class="logo logo-rodape" href="index.html#inicio">Marcenaria<span>MRT</span><small>MARCENARIA SOB MEDIDA</small></a><p>Móveis sob medida com beleza, funcionalidade e cuidado em cada detalhe.</p></div>
+            <div class="rodape-coluna"><h2>Navegue</h2><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Referências</a><a href="#formulario">Orçamento</a></div>
+            <div class="rodape-coluna"><h2>Ambientes</h2><a href="servicos.html">Cozinhas e salas</a><a href="servicos.html">Quartos e closets</a><a href="servicos.html">Escritórios</a><a href="servicos.html">Conheça os serviços</a></div>
+            <div class="rodape-coluna rodape-contato"><h2>Vamos conversar?</h2><p>Fale sobre o seu próximo projeto.</p><a class="link-seta link-claro" href="#formulario">Solicite um orçamento <span>↗</span></a><div class="rodape-canais" aria-label="Canais de contato e redes sociais"></div></div>
+        </div>
+        <div class="rodape-base"><span>© <span id="ano"></span> Marcenaria MRT. Todos os direitos reservados.</span><span>Feito com cuidado, do primeiro corte ao último detalhe.</span></div>
+    </footer>
+    <a class="botao voltar-inicio" href="#conteudo" aria-label="Voltar ao início da página">↑ <span class="voltar-texto">Início</span></a>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
